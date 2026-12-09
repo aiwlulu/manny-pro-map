@@ -9,10 +9,11 @@ links:
   wikipedia: "https://en.wikipedia.org/wiki/23andMe"
   wikipedia_zh: "https://zh.wikipedia.org/zh-tw/23andMe"
   website: "https://www.23andme.com"
+  leadership: "https://www.23andme.org/about/governance/"
 people:
-  - { name: Anne Wojcicki, role: 創辦人, photo: { file: "Anne Wojcicki (36938473750) (cropped).jpg", license: CC BY 2.0, author: TechCrunch } }
+  - { name: Anne Wojcicki, role: 共同創辦人、23andMe Research Institute 執行長, photo: { file: "Anne Wojcicki (36938473750) (cropped).jpg", license: CC BY 2.0, author: TechCrunch } }
   - { name: Linda Avey, role: 共同創辦人, photo: { file: Linda Avey in 2008.jpg, license: CC BY-SA 2.0, author: "Luca Sartoni from Ravenna, Italy" } }
   - { name: Paul Cusenza, role: 創辦人 }
-  - { name: Richard Schaller }
+  - { name: Richard Scheller, role: 前首席科學官暨治療事業主管 }
 sources:
   - "podcast:2024-04-29-ep67"

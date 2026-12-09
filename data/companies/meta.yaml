@@ -9,12 +9,14 @@ links:
   website: "https://www.meta.com/"
   wikipedia: "https://en.wikipedia.org/wiki/Meta_Platforms"
   wikipedia_zh: "https://zh.wikipedia.org/zh-tw/Meta_Platforms"
+  leadership: "https://about.fb.com/news/2026/09/launching-meta-enterprise-platform/"
 people:
   - { name: Mark Zuckerberg, zh: 祖克柏, role: 執行長, photo: { file: "Mark Zuckerberg F8 2019 Keynote (32830578717) (cropped).jpg", license: CC BY 2.0, author: "Anthony Quintano from Westminster, United States" } }
   - { name: Eduardo Saverin, role: 創辦人, photo: { file: Eduardo Saverin CHINICT.JPG, license: CC BY-SA 3.0, author: Gravesv38 } }
   - { name: Dustin Moskovitz, role: 創辦人, photo: { file: "Web Summit 2017 - Centre Stage Day 2 DF2 5495 (24396886968).jpg", license: CC BY 2.0, author: Web Summit } }
   - { name: Chris Hughes, role: 創辦人, photo: { file: "Chris Hughes (cropped).jpg", license: CC BY 2.0, author: USV } }
   - { name: Andrew McCollum, role: 創辦人 }
+  - { name: CJ Desai, role: 首席企業平台主管 }
   - { name: Sheryl Sandberg, role: 前營運長, photo: { file: Sheryl Sandberg Moet Hennessy Financial Times Club Dinner 2011.jpg, license: CC BY 2.0, author: Financial Times } }
   - { name: Michael Abrash, role: Reality Labs 首席科學家, photo: { file: Michael Abrash at Facebook's F8 2015.jpg, license: CC BY 2.0, author: Maurizio Pesce } }
 revenue:

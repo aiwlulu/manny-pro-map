@@ -10,10 +10,12 @@ links:
   website: "https://apple.com/at/"
   wikipedia: "https://en.wikipedia.org/wiki/Apple_Inc."
   wikipedia_zh: "https://zh.wikipedia.org/zh-tw/蘋果公司"
+  leadership: "https://www.apple.com/tw/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/"
 people:
   - { name: Steve Wozniak, role: 創辦人, photo: { file: Steve Wozniak by Gage Skidmore.jpg, license: CC BY-SA 3.0, author: Gage Skidmore } }
   - { name: Steve Jobs, role: 創辦人, photo: { file: Steve Jobs Headshot 2010-CROP2.jpg, license: CC BY-SA 3.0, author: "MetalGearLiquid, based on File:Steve_Jobs_Headshot_2010-CROP.jpg made by Matt Yo" } }
   - { name: John Ternus, role: 執行長 }
+  - { name: Tim Cook, zh: 庫克, role: 執行董事長暨前執行長 }
 revenue:
   fy: FY2026
   total: 480

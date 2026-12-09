@@ -10,12 +10,12 @@ links:
   website: "https://www.nvidia.com/"
   wikipedia: "https://en.wikipedia.org/wiki/Nvidia"
   wikipedia_zh: "https://zh.wikipedia.org/zh-tw/英伟达"
-  leadership: "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
+  leadership: "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
   quarterly: "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
   acquisition: "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
 people:
-  - { name: Jensen Huang, zh: 黃仁勳, role: 共同創辦人、前執行長, photo: { file: Jen-Hsun Huang 2025.jpg, license: Public domain, author: The White House } }
-  - { name: Colette Kress, role: 代理執行長、執行副總裁兼財務長, photo: { file: Colette Kress.png, license: CC BY 3.0, author: SiliconANGLE theCUBE } }
+  - { name: Jensen Huang, zh: 黃仁勳, role: 共同創辦人、總裁暨執行長、董事, photo: { file: Jen-Hsun Huang 2025.jpg, license: Public domain, author: The White House } }
+  - { name: Colette Kress, role: 執行副總裁兼財務長, photo: { file: Colette Kress.png, license: CC BY 3.0, author: SiliconANGLE theCUBE } }
   - { name: Harvey C. Jones, role: 董事長 }
   - { name: Chris Malachowsky, role: 創辦人, photo: { file: "Chris Malachowsky (54986972670).jpg", license: CC BY 4.0, author: Maryland GovPics } }
   - { name: Curtis Priem, role: 創辦人 }

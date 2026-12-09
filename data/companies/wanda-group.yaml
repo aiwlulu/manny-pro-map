@@ -9,7 +9,8 @@ links:
   website: "https://www.wanda-group.com/"
   wikipedia: "https://en.wikipedia.org/wiki/Wanda_Group"
   wikipedia_zh: "https://zh.wikipedia.org/zh-tw/万达集团"
+  leadership: "https://www.wanda-group.com/aboutwanda/Wan_Jianlin/"
 people:
-  - { name: Wang Jianlin, role: 創辦人, photo: { file: Wang Jianlin - Annual Meeting of the New Champions Dalian 2009.jpg, license: CC BY-SA 2.0, author: World Economic Forum } }
+  - { name: Wang Jianlin, zh: 王健林, role: 創辦人暨董事長, photo: { file: Wang Jianlin - Annual Meeting of the New Champions Dalian 2009.jpg, license: CC BY-SA 2.0, author: World Economic Forum } }
 sources:
   - "propod:cms7or6d0077o01ymcffj7gbb"

@@ -10,11 +10,13 @@ links:
   website: "http://www.aligntech.com/"
   wikipedia: "https://en.wikipedia.org/wiki/Align_Technology"
   wikipedia_zh: "https://zh.wikipedia.org/zh-tw/艾利科技"
+  leadership: "https://www.sec.gov/Archives/edgar/data/1097149/000109714926000078/algn-20261026.htm"
 people:
   - { name: John Morici, role: 財務長 }
   - { name: Muhammad Zia Chishti, role: 創辦人 }
   - { name: Kelsey Wirth, role: 共同創辦人 }
   - { name: Joseph M. Hogan, role: 總裁暨執行長 }
+  - { name: Jennifer L. Davis, role: 候任總裁暨執行長、董事 }
 revenue:
   fy: FY2025
   total: 4

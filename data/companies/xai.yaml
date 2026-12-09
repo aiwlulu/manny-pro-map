@@ -13,6 +13,7 @@ people:
   - { name: Elon Musk, role: 創辦人, photo: { file: "Elon Musk (54816836217) (cropped 2) (b).jpg", license: CC BY-SA 4.0, author: Gage Skidmore } }
   - { name: Tony Wu, role: 創辦人 }
   - { name: Igor Babuschkin, role: 創辦人 }
+  - { name: Michael Truell, role: SpaceXSI AI 軟體資深副總裁 }
 relations:
   - { type: parent, target: x }
 sources:

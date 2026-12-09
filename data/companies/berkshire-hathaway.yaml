@@ -10,9 +10,11 @@ links:
   website: "https://www.berkshirehathaway.com/"
   wikipedia: "https://en.wikipedia.org/wiki/Berkshire_Hathaway"
   wikipedia_zh: "https://zh.wikipedia.org/zh-tw/波克夏·哈薩威"
+  leadership: "https://www.berkshirehathaway.com/news/dec0126.pdf"
 people:
   - { name: Oliver Chace, role: 創辦人, photo: { file: Oliver Chace.jpg, license: Public domain, author: Henry H. Earl } }
-  - { name: Warren Buffett, role: 榮譽董事長暨董事、前執行長, zh: 巴菲特, photo: { file: Warren Buffett KU Visit.jpg, license: CC BY-SA 2.0, author: Mark Hirschey } }
+  - { name: Warren Buffett, role: 已故榮譽董事長、前執行長, zh: 巴菲特, photo: { file: Warren Buffett KU Visit.jpg, license: CC BY-SA 2.0, author: Mark Hirschey } }
+  - { name: Howard G. Buffett, role: 董事長 }
   - { name: Todd Combs, role: 前投資經理暨前 GEICO 執行長 }
   - { name: Ted Weschler, role: 投資經理 }
   - { name: Greg Abel, role: 總裁暨執行長 }
