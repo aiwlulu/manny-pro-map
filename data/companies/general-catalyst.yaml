@@ -1,0 +1,20 @@
+name: General Catalyst
+aliases: [GC]
+industry: finance
+segment: capital
+summary: "美國創業投資公司，投資種子期、早期到成長期的企業，截至 2025 年底依監管口徑管理資產約 455 億美元。"
+founded: 2000
+hq: 劍橋
+logo: { file: General Catalyst Logo.svg, license: Public domain, author: General Catalyst }
+links:
+  website: "https://www.generalcatalyst.com/"
+  wikipedia: "https://en.wikipedia.org/wiki/General_Catalyst"
+people:
+  - { name: Hemant Taneja, role: 執行長, photo: { file: Hemant Taneja TechCrunch Disrupt.png, license: CC BY 2.0, author: "TechCrunch c/o: Steve Jennings" } }
+  - { name: Ken Chenault, aliases: [Kenneth Chenault], role: 董事長暨董事總經理 }
+  - { name: Joel Cutler, role: 共同創辦人 }
+  - { name: David Fialkow, role: 共同創辦人, photo: { file: "David Fialkow (2019).jpg", license: CC BY 2.0, author: Eaglebrook School } }
+relations:
+  - { type: invested, target: aries-global, amount: 5 億美元, usd_bn: 0.5, year: 2026, detail: 旗下 Customer Value Fund 主導非稀釋性成長融資（非股權投資），用於新收購與導入 AI, source: "https://www.aries.global/newsroom/aries-global-general-catalyst" }
+sources:
+  - "pro:84h2s6a5mmuw"

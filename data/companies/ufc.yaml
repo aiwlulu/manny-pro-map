@@ -10,4 +10,5 @@ links:
 relations:
   - { type: supplier, target: paramount-skydance, kind: content, note: UFC 美國轉播權, detail: 自 2026 年起由 Paramount+ 獨家串流美國賽事，部分場次同步於 CBS 播出, year: 2026, source: "https://investor.tkogrp.com/news/news-details/2025/PARAMOUNT-AND-TKO-ANNOUNCE-HISTORIC-UFC-MEDIA-RIGHTS-AGREEMENT/default.aspx" }
 sources:
+  - "propod:cmx48vefe000n01rz69sde9i4"
   - "pro:9jdwcm4qntvx"

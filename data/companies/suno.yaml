@@ -1,0 +1,19 @@
+name: Suno
+aliases: [Suno AI, Suno Inc]
+industry: ai
+segment: aiapps
+summary: "美國生成式人工智慧音樂公司，使用者輸入文字等提示即可生成含人聲與配器的歌曲，並提供 Suno Studio 創作工具。"
+founded: 2022
+hq: 劍橋
+logo: { file: Suno logo July 2024.svg, license: Public domain, author: "Suno, Inc." }
+links:
+  website: "https://suno.com/"
+  wikipedia: "https://en.wikipedia.org/wiki/Suno_(platform)"
+  wikipedia_zh: "https://zh.wikipedia.org/zh-tw/Suno_AI"
+people:
+  - { name: Mikey Shulman, role: 共同創辦人暨執行長, interviewed: true }
+  - { name: Georg Kucsko, role: 共同創辦人 }
+  - { name: Martin Camacho, role: 共同創辦人 }
+  - { name: Keenan Freyberg, role: 共同創辦人 }
+sources:
+  - "pro:ngfgskuvw4j2"

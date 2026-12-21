@@ -1,0 +1,29 @@
+name: Take-Two Interactive
+aliases: [Take-Two, Take-Two Interactive Software, T2]
+industry: gaming
+segment: studios
+summary: "美國電子遊戲控股公司，旗下有 Rockstar Games、2K 與 Zynga 等發行品牌，開發並發行主機、電腦與手機遊戲。"
+founded: 1993
+hq: 紐約
+logo: { file: Take-Two Interactive Logo.svg, license: Public domain, author: Take-Two Interactive }
+links:
+  website: "https://www.take2games.com/"
+  wikipedia: "https://en.wikipedia.org/wiki/Take-Two_Interactive"
+  wikipedia_zh: "https://zh.wikipedia.org/zh-tw/Take-Two_Interactive"
+people:
+  - { name: Strauss Zelnick, role: 董事長暨執行長, interviewed: true, photo: { file: "Strauss Zelnick, 2015 (16339090774).jpg", license: CC BY 2.0, author: Christopher Michel } }
+  - { name: Ryan Brant, role: 共同創辦人 }
+  - { name: Mark Seremet, aliases: [Mark E. Seremet], role: 共同創辦人 }
+revenue:
+  fy: FY2026
+  total: 6.7
+  currency: USD
+  growth: 18
+  source: "https://www.sec.gov/Archives/edgar/data/0000946581/000162828026037434/ttwo-20260331.htm"
+  note: 依年報的平台別淨營收；若按內容分，經常性消費者支出約佔 78%。
+  segments:
+    - { id: mobile, name: 行動裝置, share: 50 }
+    - { id: console, name: 遊戲主機, share: 39 }
+    - { id: pc-other, name: 電腦與其他, share: 11 }
+sources:
+  - "pro:aczmvs3e4ek8"

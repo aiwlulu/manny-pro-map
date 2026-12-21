@@ -1,0 +1,33 @@
+name: McDonald's
+zh: 麥當勞
+aliases: [McDonald's Corporation, McDonalds]
+industry: services
+segment: restaurants
+summary: "美國速食連鎖集團，在全球 100 多國有逾 4.5 萬家餐廳，約 95% 由加盟主經營，營收以來自加盟店的收入為主。"
+founded: 1940
+hq: 芝加哥
+logo: { file: McDonald's Golden Arches.svg, license: Public domain, author: McDonald's }
+links:
+  website: "https://corporate.mcdonalds.com/corpmcd/home.html"
+  wikipedia: "https://en.wikipedia.org/wiki/McDonald%27s"
+  wikipedia_zh: "https://zh.wikipedia.org/zh-tw/麦当劳"
+people:
+  - { name: Chris Kempczinski, aliases: [Christopher Kempczinski], role: 董事長、總裁暨執行長, photo: { file: "Chris Kempczinski, McDonald’s President and CEO.jpg", license: CC BY-SA 4.0, author: Bob Coscarelli } }
+  - { name: Ray Kroc, role: 已故 McDonald's Corporation 創辦人, photo: { file: Ray Kroc 1978.jpg, license: Public domain, author: Unknown author } }
+  - { name: Richard McDonald, role: 已故創始餐廳共同創辦人 }
+  - { name: Maurice McDonald, role: 已故創始餐廳共同創辦人 }
+revenue:
+  fy: FY2025
+  total: 27
+  currency: USD
+  growth: 4
+  source: "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm"
+  note: 依年報合併損益表的營收項目。
+  segments:
+    - { id: franchised, name: 加盟餐廳收入, share: 62 }
+    - { id: company-operated, name: 直營餐廳銷售, share: 36 }
+    - { id: other, name: 其他, share: 2 }
+sources:
+  - "pro:t26gw2vvxzx3"
+  - "pro:aa3jh3ru9m3d"
+  - "pro:cmqbyuv6m6qp"

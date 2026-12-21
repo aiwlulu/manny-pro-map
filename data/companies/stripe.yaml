@@ -21,6 +21,7 @@ relations:
   - { type: competitor, target: paypal }
   - { type: competitor, target: block }
 sources:
+  - "propod:cmxklbfon0a4j01z395fch16r"
   - "pro:3ugurmxm2sce"
   - "pro:r9fgagndpvde"
   - "propod:cmtxjkl5v0cdb01tp0meieabe"

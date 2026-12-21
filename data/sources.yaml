@@ -1,4 +1,76 @@
 # Manny sources referenced by companies. Bibliographic data only: title, date, URL.
+- id: "pro:84h2s6a5mmuw"
+  kind: pro
+  column: 科技曼讀
+  title: "從賣軟體到買公司：AI Rollups 的機會與限制"
+  date: 2026-12-18
+  url: https://pro.manny-li.com/posts/ai-rollups-84h2s6a5mmuw
+- id: "pro:gfhvkc3jbneb"
+  kind: pro
+  column: 巨人之聲
+  title: "Meta Muse 免費真好用，但誰來買單？（Meta 創辦人暨執行長 Mark Zuckerberg）"
+  date: 2026-12-16
+  url: https://pro.manny-li.com/posts/meta-muse-mark-zuckerberg-gfhvkc3jbneb
+- id: "pro:rbbpx5say8rv"
+  kind: pro
+  column: 曼報俱樂部
+  title: "2026 年 11 月你問我答"
+  date: 2026-12-14
+  url: https://pro.manny-li.com/posts/ama-nov-2026-rbbpx5say8rv
+- id: "pro:ngfgskuvw4j2"
+  kind: pro
+  column: 巨人之聲
+  title: "AI 音樂能從侵權洪水猛獸變成產業救星？（Suno 創辦人 Mikey Shulman）"
+  date: 2026-12-13
+  url: https://pro.manny-li.com/posts/suno-mikey-shulman-ngfgskuvw4j2
+- id: "propod:cmxklbfon0a4j01z395fch16r"
+  kind: pro-podcast
+  column: 商業解碼
+  title: "VISA"
+  date: 2026-12-13
+  url: https://pro.manny-li.com/episodes/cmxklbfon0a4j01z395fch16r
+- id: "propod:cmx48vefe000n01rz69sde9i4"
+  kind: pro-podcast
+  column: 巨人之聲
+  title: "TKO 如何用更少的錢，建立更有價值的體育資產"
+  date: 2026-12-01
+  url: https://pro.manny-li.com/episodes/cmx48vefe000n01rz69sde9i4
+- id: "propod:cmx48y6qc000s01rz7gjg3lef"
+  kind: pro-podcast
+  column: 巨人之聲
+  title: "當 AI 能一鍵生成 App，留 Figma 這些設計軟體何用？"
+  date: 2026-12-01
+  url: https://pro.manny-li.com/episodes/cmx48y6qc000s01rz7gjg3lef
+- id: "pro:9xqet6d6kh5q"
+  kind: pro
+  column: 科技曼讀
+  title: "軟體吞噬世界之後，智慧讓邊界消融"
+  date: 2026-11-30
+  url: https://pro.manny-li.com/posts/the-next-era-of-software-2026-9xqet6d6kh5q
+- id: "pro:t26gw2vvxzx3"
+  kind: pro
+  column: 商業解碼
+  title: "速食的慢生意 III：高報酬不等於高成長——McDonald's Corporation"
+  date: 2026-11-29
+  url: https://pro.manny-li.com/posts/mcdonalds-financial-analysis-t26gw2vvxzx3
+- id: "pro:aa3jh3ru9m3d"
+  kind: pro
+  column: 商業解碼
+  title: "速食的慢生意 II：當房東換來的不只是租金"
+  date: 2026-11-29
+  url: https://pro.manny-li.com/posts/fast-food-franchise-models-aa3jh3ru9m3d
+- id: "pro:cmqbyuv6m6qp"
+  kind: pro
+  column: 商業解碼
+  title: "速食的慢生意 I：靠收租賺錢的速食龍頭"
+  date: 2026-11-29
+  url: https://pro.manny-li.com/posts/mcdonalds-business-model-cmqbyuv6m6qp
+- id: "pro:aczmvs3e4ek8"
+  kind: pro
+  column: 巨人之聲
+  title: "一個不玩遊戲的 CEO，如何打造全球最暢銷的遊戲？（Take-Two 執行長 Strauss Zelnick）"
+  date: 2026-11-27
+  url: https://pro.manny-li.com/posts/take-two-strauss-zelnick-aczmvs3e4ek8
 - id: "propod:cmwlif8is0beh01s2duap0aey"
   kind: pro-podcast
   column: 商業解碼

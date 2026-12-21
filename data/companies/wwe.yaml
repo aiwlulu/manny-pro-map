@@ -10,4 +10,5 @@ links:
 relations:
   - { type: supplier, target: netflix, kind: content, note: WWE Raw 播映權, detail: 自 2025 年起 Netflix 在美國等市場獨家播出每週節目 Raw, year: 2025, source: "https://about.netflix.com/en/news/netflix-to-become-new-home-of-wwe-raw-beginning-2025" }
 sources:
+  - "propod:cmx48vefe000n01rz69sde9i4"
   - "pro:9jdwcm4qntvx"

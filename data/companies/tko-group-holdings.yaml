@@ -26,4 +26,5 @@ relations:
   - { type: parent, target: ufc, year: 2023, source: "https://tkogrp.com/our-businesses/" }
   - { type: parent, target: wwe, year: 2023, source: "https://tkogrp.com/our-businesses/" }
 sources:
+  - "propod:cmx48vefe000n01rz69sde9i4"
   - "pro:9jdwcm4qntvx"
