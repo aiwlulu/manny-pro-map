@@ -125,6 +125,8 @@ relations:
   url: https://pro.manny-li.com/posts/...
 ```
 
+一次要加多筆時，可以把清單寫成 JSON 交給 `scripts/add-sources.mjs`（格式見檔案開頭的說明），它會寫入來源、把 id 加到各公司、更新人物索引，加上 `release` 時一併更新版本號與 `CHANGELOG.md`。先用 `--dry-run` 看會改哪些檔案，寫入後執行 `npm run build` 驗證。
+
 ## 字型
 
 首頁預載常用的 Noto Sans TC 字型。遇到常用字型未收錄的字，瀏覽器會按 Unicode 範圍從本站載入所需的 Fontsource 字型分片。建置時會從 npm 套件複製 CSS、字型與授權檔至 `site/fonts/noto/`，新增資料時無需更新字型或字元清單。

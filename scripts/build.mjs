@@ -18,10 +18,22 @@ const CURRENCIES = ['USD', 'TWD', 'JPY', 'EUR', 'KRW', 'GBP', 'SEK', 'CNY', 'HKD
 const indIds =new Set(industries.map((i) => i.id));
 const segIds = new Map(industries.map((i) => [i.id, new Set((i.segments ?? []).map((g) => g.id))]));
 const srcIds = new Set();
+// Mirrored in site/app.js (KIND): an unknown kind breaks the search index in the browser
+const SOURCE_KINDS = ['pro', 'pro-podcast', 'podcast'];
+const srcUrls = new Set();
 for (const s of sources) {
+  const at = s.id ?? s.title ?? '(entry without id)';
+  if (!s.id || !s.title || !s.url || !s.date) { err('sources.yaml', `${at} needs id, title, date and url`); continue; }
   if (srcIds.has(s.id)) err('sources.yaml', `duplicate id ${s.id}`);
   srcIds.add(s.id);
-  if (!MANNY_HOSTS.includes(new URL(s.url).hostname)) err('sources.yaml', `${s.id} url must point to Manny's own site`);
+  if (!SOURCE_KINDS.includes(s.kind)) err('sources.yaml', `${s.id} kind must be one of ${SOURCE_KINDS.join(', ')}`);
+  const day = String(s.date);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(day) || Number.isNaN(Date.parse(day)) || new Date(day).toISOString().slice(0, 10) !== day) err('sources.yaml', `${s.id} date must be a real YYYY-MM-DD`);
+  let url;
+  try { url = new URL(s.url); } catch { err('sources.yaml', `${s.id} url is not a URL`); continue; }
+  if (url.protocol !== 'https:' || !MANNY_HOSTS.includes(url.hostname)) err('sources.yaml', `${s.id} url must be https on Manny's own site`);
+  if (srcUrls.has(s.url)) err('sources.yaml', `${s.id} repeats a url already listed`);
+  srcUrls.add(s.url);
 }
 
 // Direct Commons thumbnail URL; saves the two redirects of Special:FilePath
@@ -44,6 +56,8 @@ for (const f of readdirSync('data/companies').filter((f) => f.endsWith('.yaml'))
   if (!c.summary) err(at, 'summary is required');
   else if ([...c.summary].length > 90) err(at, `summary too long (${[...c.summary].length} > 90 chars)`);
   for (const s of c.sources ?? []) if (!srcIds.has(s)) err(at, `unknown source ${s}`);
+  if (new Set(c.sources ?? []).size !== (c.sources ?? []).length) err(at, 'a source is listed twice');
+  for (const p of c.people ?? []) if (!p?.name) err(at, 'every person needs a name');
   // Extended: not covered by Manny, so its links must carry the sources
   if (!c.sources?.length && !c.extended) err(at, 'at least one Manny source is required (or extended: true)');
   for (const [k, u] of Object.entries(c.links ?? {})) {
