@@ -6,6 +6,18 @@
 - **中版本**：新功能，或新增一批公司資料
 - **小版本**：修正錯誤、調整資料
 
+## [2.11.0] - 2026-12-21
+
+### 資料
+- 收錄 11 月 27 日至 12 月 18 日的 9 篇曼報 Pro 文章與 3 集 Pro Podcast，涵蓋 McDonald's、Take-Two、Suno、Meta、AI Rollups、VISA、TKO 與 Figma，並連結相關公司
+- 新增 McDonald's、Take-Two Interactive、Suno、General Catalyst 與 Aries Global 公司卡，附標誌、關鍵人物與照片；McDonald's 與 Take-Two 補上最近一個完整財年的營收結構，並標示 General Catalyst 對 Aries Global 的成長融資
+- 補上 Mark Zuckerberg、Mikey Shulman、Strauss Zelnick 的「巨人之聲」索引
+- 為 14 家原本沒有標誌的公司補上官網圖示：Angelalign、Ares、Aries Global、Banana Ball、Calif、Decathlon、Equitable Life Assurance、Exa、Glanbia、Hadrian、Kratos Defense、Phillips、TransCore、Valor Equity Partners
+
+### 改善
+- 建置時多檢查來源的必要欄位、日期格式、類型與重複網址，以及公司重複引用同一來源、人物缺姓名
+- 新增 `scripts/add-sources.mjs`，可從清單一次加入新文章與新集數、連結公司，並更新人物索引、版本號與更新紀錄
+
 ## [2.10.0] - 2026-11-20
 
 ### 資料
