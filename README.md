@@ -17,6 +17,20 @@ Pro Map 是曼報讀者維護的非官方索引。用公司、人物或文章標
 
 網站索引收錄標題、日期和原站連結。公司簡介與關係以官網、財報等公開資料為基礎，圖片授權與來源標在公司卡或人物頁。
 
+地圖由四種資料組成，彼此用 id 串起來：
+
+```mermaid
+flowchart LR
+  src["文章與節目<br/>data/sources.yaml<br/>標題、日期、原站連結"]
+  co["公司<br/>data/companies/*.yaml<br/>簡介、人物、營收結構"]
+  ind["產業<br/>data/industries.yaml<br/>上中下游區段"]
+  ppl["人物索引<br/>data/people-sources.json"]
+  co -->|sources 列出談到它的文章| src
+  co -->|industry、segment| ind
+  co -->|relations：收購、投資、<br/>競爭、合作、供應| co
+  ppl -->|人名對到文章| src
+```
+
 Pro Map 與曼報（Manny Li）無隸屬關係。完整文章與節目請到曼報原站閱讀或收聽，可從 [曼報 Pro 訂閱頁](https://pro.manny-li.com/join) 或 [曼報 Pro 免費導覽](https://tour.manny-li.com/index.html) 開始。
 
 ## 在本機執行
@@ -30,11 +44,34 @@ npm run dev
 
 `npm run dev` 會產生網站資料並啟動本機預覽。只需驗證資料和建置網站時，執行 `npm run build`。
 
+```mermaid
+flowchart LR
+  yaml["data/ 底下的<br/>YAML 與 JSON"] --> build["npm run build<br/>scripts/build.mjs"]
+  build -->|格式、id、連結有誤| fail["列出錯誤並停止"]
+  build -->|通過| json["site/data.json"]
+  json --> site["site/ 靜態網站"]
+  site -->|push 到 main| pages["GitHub Actions<br/>建置並發布到 GitHub Pages"]
+```
+
+建置會檢查每筆資料：文章連結必須是曼報原站的 https 網址、id 與網址不能重複、公司與產業的 id 要對得上，上下游關係要附來源。營收資料超過兩個財年只提醒、不擋建置。
+
 ## 回報問題與貢獻
 
 歡迎 [開 issue](https://github.com/aiwlulu/manny-pro-map/issues/new) 回報職稱、公司關係或連結錯誤。附上公司或人物名稱，以及可核對的公開來源，方便維護者確認。
 
 公司資料放在 `data/companies/`，每家一個 YAML。文章與節目的索引放在 `data/sources.yaml`。新增或修改資料前，請參閱 [貢獻指南](CONTRIBUTING.md)。
+
+```mermaid
+flowchart LR
+  find["發現錯誤或缺漏"] --> how{"自己改？"}
+  how -->|否| issue["開 issue<br/>附名稱與公開來源"]
+  how -->|是| pr["改 data/ 的 YAML<br/>送 PR"]
+  pr --> ci["CI 跑 npm run build"]
+  ci --> review["維護者核對來源<br/>與著作權底線"]
+  issue --> review
+  review --> merge["合併到 main<br/>網站自動更新"]
+  merge -.-> release["累積到一個版本<br/>寫進 CHANGELOG 並發版"]
+```
 
 ## 授權
 
