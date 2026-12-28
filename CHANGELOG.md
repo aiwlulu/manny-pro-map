@@ -6,6 +6,15 @@
 - **中版本**：新功能，或新增一批公司資料
 - **小版本**：修正錯誤、調整資料
 
+## [2.12.0] - 2026-12-28
+
+### 資料
+- 收錄 12 月 23 日至 12 月 28 日的 4 篇曼報 Pro 文章與 2 集 Pro Podcast，涵蓋 Garmin「腕中選一」系列、AI Rollups 與 Meta Muse，並連結相關公司
+- 新增 Garmin、Shimano、TOTO、WHOOP、Oura、Polar、Suunto 與 TrainingPeaks 公司卡，附標誌與關鍵人物；Garmin、Shimano 與 TOTO 補上最近一個完整財年的營收結構，並標示 Garmin 收購 TrainingPeaks
+
+### 修正
+- Andreessen Horowitz、Sequoia Capital 與 Meta 的總部地名改為正體字「門洛帕克」
+
 ## [2.11.0] - 2026-12-21
 
 ### 資料
