@@ -4,7 +4,7 @@ industry: finance
 segment: capital
 summary: "美國私人風險投資公司，又名 a16z，投資早期與成長期科技新創企業。"
 founded: 2009
-hq: 门洛帕克
+hq: 門洛帕克
 logo: { file: Andreessen Horowitz new logo.svg, license: Public domain, author: Unknown designer }
 links:
   website: "https://a16z.com/"

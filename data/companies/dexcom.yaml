@@ -12,5 +12,7 @@ links:
 people:
   - { name: Kevin Sayer, role: 執行董事長 }
   - { name: Jacob Leach, role: 總裁暨執行長 }
+relations:
+  - { type: invested, target: oura, amount: 7500 萬美元, usd_bn: 0.075, year: 2024, detail: 策略投資，並合作整合血糖與穿戴數據, source: "https://investors.dexcom.com/news/news-details/2024/Dexcom-and-URA-Announce-Strategic-Partnership/default.aspx" }
 sources:
   - "podcast:2024-11-21-ep87"

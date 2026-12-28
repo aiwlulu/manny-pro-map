@@ -1,0 +1,28 @@
+name: TOTO
+zh: 東陶
+aliases: [TOTO LTD., 東洋陶器, 東陶機器]
+industry: consumer
+segment: brands
+summary: 製造馬桶、免治馬桶座、水龍頭等衛浴及住宅設備，也生產半導體製造設備用的精密陶瓷零組件。
+founded: 1917
+hq: 北九州市
+logo: { file: TOTO logo.svg, license: Public domain, author: Monaneko }
+links:
+  website: https://www.toto.com/en/
+  wikipedia: https://en.wikipedia.org/wiki/Toto_Ltd.
+  wikipedia_zh: https://zh.wikipedia.org/zh-tw/TOTO
+  leadership: https://jp.toto.com/en/company/profile/information/executives/
+people:
+  - { name: Kazuchika Okura, zh: 大倉和親, role: 創辦人, photo: { file: Ohkura Kazuchika.png, license: Public domain, author: 日本工業倶楽部 } }
+  - { name: Shinya Tamura, zh: 田村信也, role: 代表董事、社長執行役員 }
+revenue:
+  fy: FY2025
+  total: 740
+  currency: JPY
+  growth: 2
+  source: https://www2.jpx.co.jp/disc/53320/140120260430514673.pdf
+  segments:
+    - { id: housing-equipment, name: 住宅設備, share: 91 }
+    - { id: ceramics, name: 精密陶瓷, share: 9 }
+sources:
+  - "pro:ch6arn4p4mjv"

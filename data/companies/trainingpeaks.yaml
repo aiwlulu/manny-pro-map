@@ -1,0 +1,16 @@
+name: TrainingPeaks
+industry: software
+segment: apps
+summary: 提供耐力運動訓練規劃與分析平台，讓教練與運動員安排課表、記錄訓練並追蹤表現。
+founded: 1999
+hq: 路易維爾
+links:
+  website: https://www.trainingpeaks.com/
+  leadership: https://www.trainingpeaks.com/media/
+people:
+  - { name: Joe Friel, role: 共同創辦人 }
+  - { name: Dirk Friel, role: 共同創辦人 }
+  - { name: Gear Fisher, role: 共同創辦人 }
+  - { name: Lee Gerakos, role: 總裁 }
+sources:
+  - "pro:n3m8unwqmeng"

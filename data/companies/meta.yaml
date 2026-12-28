@@ -3,7 +3,7 @@ industry: platforms
 segment: social
 summary: "經營 Facebook、Instagram、Messenger、WhatsApp 與 Threads 等社群與通訊應用，並投入虛擬實境裝置、智慧眼鏡及人工智慧研發。"
 founded: 2004
-hq: 门洛帕克
+hq: 門洛帕克
 logo: { file: "Facebook, Inc. Logo 2019.svg", license: Public domain, author: Inc. }
 links:
   website: "https://www.meta.com/"
@@ -30,6 +30,7 @@ revenue:
     - { id: advertising, name: 廣告, share: 98 }
     - { id: other, name: 其他, share: 2 }
 sources:
+  - "propod:cmy06a9zx061t01xbczty5p6m"
   - "pro:gfhvkc3jbneb"
   - "pro:3ugurmxm2sce"
   - "propod:cmvxgkfi401ff01z72ntc4iqm"

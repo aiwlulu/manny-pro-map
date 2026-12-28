@@ -4,7 +4,7 @@ industry: finance
 segment: capital
 summary: "美國創業投資公司，主要投資科技領域未上市企業的種子期、早期與成長階段。"
 founded: 1972
-hq: 门洛帕克
+hq: 門洛帕克
 logo: { file: Sequoia Capital logo.svg, license: Public domain, author: Sequoia Capital }
 links:
   website: "http://www.sequoiacap.com/"

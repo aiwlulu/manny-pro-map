@@ -1,0 +1,18 @@
+name: Suunto
+aliases: [Suunto Oy, 頌拓]
+industry: hardware
+segment: devices
+summary: 開發戶外活動用的 GPS 運動手錶、潛水電腦、指北針，以及記錄與分析運動的手機應用程式。
+founded: 1936
+hq: 萬塔
+logo: { file: Suunto logo blackonwhite rgb.jpg, license: CC BY-SA 4.0, author: Rich Witamin }
+links:
+  website: https://www.suunto.com/
+  wikipedia: https://en.wikipedia.org/wiki/Suunto
+  wikipedia_zh: https://zh.wikipedia.org/zh-tw/%E9%A2%82%E6%8B%93
+  leadership: https://www.suunto.com/en-us/News/suunto-streamlines-operations-to-strengthen-its-international-competitiveness/
+people:
+  - { name: Tuomas Vohlonen, role: 創辦人 }
+  - { name: Ma Hao (Marco), role: 董事長暨執行長 }
+sources:
+  - "pro:rbrq9xkj9gya"

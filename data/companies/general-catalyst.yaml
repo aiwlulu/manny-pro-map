@@ -17,4 +17,5 @@ people:
 relations:
   - { type: invested, target: aries-global, amount: 5 億美元, usd_bn: 0.5, year: 2026, detail: 旗下 Customer Value Fund 主導非稀釋性成長融資（非股權投資），用於新收購與導入 AI, source: "https://www.aries.global/newsroom/aries-global-general-catalyst" }
 sources:
+  - "propod:cmy2jmm8q042j01qc6hwq1km8"
   - "pro:84h2s6a5mmuw"

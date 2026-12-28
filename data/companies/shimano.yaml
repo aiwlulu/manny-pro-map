@@ -1,0 +1,28 @@
+name: Shimano
+zh: 禧瑪諾
+aliases: [Shimano Inc., シマノ]
+industry: consumer
+segment: brands
+summary: 開發及製造自行車變速、煞車等零組件，也生產釣具與划船用器材。
+founded: 1921
+hq: 堺市
+logo: { file: Shimano logo.svg, license: Public domain, author: Unknown author }
+links:
+  website: https://www.shimano.com/en/company/
+  wikipedia: https://en.wikipedia.org/wiki/Shimano
+  wikipedia_zh: https://zh.wikipedia.org/zh-tw/%E7%A6%A7%E7%8E%9B%E8%AF%BA
+  leadership: https://www.shimano.com/en/company/executives.html
+people:
+  - { name: Shozaburo Shimano, zh: 島野庄三郎, role: 創辦人 }
+  - { name: Taizo Shimano, zh: 島野泰三, role: 代表董事兼社長 }
+revenue:
+  fy: FY2025
+  total: 470
+  currency: JPY
+  growth: 3
+  source: https://www2.jpx.co.jp/disc/73090/140120260209552874.pdf
+  segments:
+    - { id: bicycle-components, name: 自行車零組件, share: 76 }
+    - { id: fishing-tackle, name: 釣具, share: 24 }
+sources:
+  - "pro:ch6arn4p4mjv"

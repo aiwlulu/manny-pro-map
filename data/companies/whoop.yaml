@@ -1,0 +1,23 @@
+name: WHOOP
+aliases: ['WHOOP, Inc.']
+industry: hardware
+segment: devices
+summary: 開發無螢幕穿戴裝置，透過會員服務追蹤睡眠、運動負荷及身體恢復，並提供訓練建議。
+founded: 2012
+hq: 波士頓
+links:
+  website: https://www.whoop.com/us/en/
+  wikipedia: https://en.wikipedia.org/wiki/Whoop_(company)
+  leadership: https://www.whoop.com/us/en/press-center/whoop-launches-whoop-humans-the-most-verifiably-human-social-network/
+people:
+  - { name: Will Ahmed, role: 共同創辦人暨執行長, photo: { file: 'Will Ahmed, Founder & CEO of WHOOP.jpg', license: CC BY-SA 2.0, author: Chase McCann } }
+  - { name: John Capodilupo, role: 共同創辦人 }
+  - { name: Aurelian Nicolae, role: 共同創辦人 }
+relations:
+  - { type: competitor, target: oura, note: 睡眠、恢復與日常活動追蹤 }
+  - { type: competitor, target: polar, note: 無螢幕運動與健康手環 }
+  - { type: partner, target: openai, note: WHOOP Coach 上線時整合 OpenAI 模型 }
+sources:
+  - "pro:n3m8unwqmeng"
+  - "pro:rbrq9xkj9gya"
+  - "pro:ch6arn4p4mjv"

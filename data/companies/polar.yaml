@@ -1,0 +1,17 @@
+name: Polar
+aliases: [Polar Electro, Polar Electro Oy]
+industry: hardware
+segment: devices
+summary: 開發運動手錶、心率感測器及訓練分析軟體，用於記錄運動表現、睡眠與恢復狀況。
+founded: 1977
+hq: 肯佩萊
+logo: { file: Polar Electro Logo.svg, license: Public domain, author: Unknown author }
+links:
+  website: https://www.polar.com/en
+  wikipedia: https://en.wikipedia.org/wiki/Polar_Electro
+  leadership: https://www.polar.com/en/media-room/polar-debuts-street-x
+people:
+  - { name: Seppo Säynäjäkangas, role: 創辦人 }
+  - { name: Sander Werring, role: 執行長 }
+sources:
+  - "pro:rbrq9xkj9gya"

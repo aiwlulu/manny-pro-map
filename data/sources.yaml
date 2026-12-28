@@ -1,4 +1,40 @@
 # Manny sources referenced by companies. Bibliographic data only: title, date, URL.
+- id: "pro:n3m8unwqmeng"
+  kind: pro
+  column: 商業解碼
+  title: "腕中選一 IV：高報酬成長的邊界——Garmin"
+  date: 2026-12-28
+  url: https://pro.manny-li.com/posts/garmin-financial-analysis-n3m8unwqmeng
+- id: "pro:rbrq9xkj9gya"
+  kind: pro
+  column: 商業解碼
+  title: "腕中選一 III：專業市場的優勢有助於走進大眾市場嗎？"
+  date: 2026-12-28
+  url: https://pro.manny-li.com/posts/garmin-competitive-advantage-rbrq9xkj9gya
+- id: "pro:ch6arn4p4mjv"
+  kind: pro
+  column: 商業解碼
+  title: "腕中選一 II：範疇經濟的機會與限制"
+  date: 2026-12-28
+  url: https://pro.manny-li.com/posts/economies-of-scope-ch6arn4p4mjv
+- id: "pro:8wnzv6xzzgwf"
+  kind: pro
+  column: 商業解碼
+  title: "腕中選一 I：從車用導航到運動手錶的轉型之路"
+  date: 2026-12-27
+  url: https://pro.manny-li.com/posts/garmin-business-model-8wnzv6xzzgwf
+- id: "propod:cmy2jmm8q042j01qc6hwq1km8"
+  kind: pro-podcast
+  column: 科技曼讀
+  title: "從賣軟體到買公司：AI Rollups 的機會與限制"
+  date: 2026-12-25
+  url: https://pro.manny-li.com/episodes/cmy2jmm8q042j01qc6hwq1km8
+- id: "propod:cmy06a9zx061t01xbczty5p6m"
+  kind: pro-podcast
+  column: 巨人之聲
+  title: "Meta Muse 免費真好用，但誰來買單？"
+  date: 2026-12-23
+  url: https://pro.manny-li.com/episodes/cmy06a9zx061t01xbczty5p6m
 - id: "pro:84h2s6a5mmuw"
   kind: pro
   column: 科技曼讀

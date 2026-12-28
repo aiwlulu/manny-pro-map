@@ -1,0 +1,43 @@
+name: Garmin
+zh: 國際航電
+aliases: [Garmin Ltd.]
+industry: hardware
+segment: devices
+summary: 開發 GPS 導航與穿戴裝置，產品包括運動手錶、單車碼表、航空與航海電子設備，以及車廠用電子系統。
+founded: 1989
+hq: 沙夫豪森
+links:
+  website: https://www.garmin.com/en-US/
+  wikipedia: https://en.wikipedia.org/wiki/Garmin
+  wikipedia_zh: https://zh.wikipedia.org/zh-tw/Garmin
+  leadership: https://www.garmin.com/en-GB/company/leadership/directors/clifton-pemble/
+people:
+  - { name: Gary Burrell, zh: 蓋瑞・布瑞爾, role: 共同創辦人 }
+  - { name: Min Kao, zh: 高民環, role: 共同創辦人暨執行董事長 }
+  - { name: Clifton Pemble, role: 總裁暨執行長 }
+revenue:
+  fy: FY2025
+  total: 7.2
+  currency: USD
+  growth: 15
+  source: https://www.sec.gov/Archives/edgar/data/1121788/000119312526056028/grmn-20251227.htm
+  segments:
+    - { id: fitness, name: 健身, share: 33 }
+    - { id: outdoor, name: 戶外, share: 28 }
+    - { id: aviation, name: 航空, share: 14 }
+    - { id: marine, name: 航海, share: 16 }
+    - { id: auto-oem, name: 車用, share: 9 }
+relations:
+  - { type: competitor, target: apple, note: 智慧手錶與運動追蹤 }
+  - { type: competitor, target: tomtom, note: 車用衛星導航裝置 }
+  - { type: competitor, target: whoop, note: 穿戴式睡眠及恢復追蹤 }
+  - { type: competitor, target: oura, note: 穿戴式睡眠及恢復追蹤 }
+  - { type: competitor, target: polar, note: 運動手錶與訓練追蹤 }
+  - { type: competitor, target: suunto, note: 戶外 GPS 運動手錶 }
+  - { type: supplier, target: ford, kind: software, segment: auto-oem, note: 車載導航, detail: 為福特新一代 SYNC 系統提供導航技術，首批車款包括 Mustang Mach-E, year: 2020, source: https://www.garmin.com/en-US/newsroom/press-release/automotive/2020-garmin-and-ford-collaborate-on-next-generation-of-sync-for-mustang-mach-e/ }
+  - { type: acquired, target: trainingpeaks, year: 2026, detail: 連同肌力訓練平台 TrainHeroic 一併收購，金額未揭露, source: "https://www.prnewswire.com/news-releases/garmin-acquires-trainingpeaks-and-trainheroic-leading-endurance-and-strength-training-platforms-for-athletes-and-coaches-302832078.html" }
+sources:
+  - "pro:n3m8unwqmeng"
+  - "pro:rbrq9xkj9gya"
+  - "pro:ch6arn4p4mjv"
+  - "pro:8wnzv6xzzgwf"

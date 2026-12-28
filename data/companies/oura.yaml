@@ -1,0 +1,23 @@
+name: Oura
+aliases: [ŌURA, Oura Inc., Oura Health, Oura Health Oy]
+industry: hardware
+segment: devices
+summary: 開發智慧戒指及配套會員服務，利用感測器與手機應用程式追蹤睡眠、活動及身體恢復。
+founded: 2013
+hq: 舊金山
+links:
+  website: https://ouraring.com/
+  wikipedia: https://en.wikipedia.org/wiki/Oura_Health
+  leadership: https://ouraring.com/leadership
+people:
+  - { name: Petteri Lahtela, role: 共同創辦人 }
+  - { name: Kari Kivelä, role: 共同創辦人 }
+  - { name: Markku Koskela, role: 共同創辦人 }
+  - { name: Tom Hale, role: 執行長 }
+relations:
+  - { type: competitor, target: samsung-electronics, note: 智慧戒指 }
+  - { type: partner, target: dexcom, note: 整合 Stelo 血糖資料與 Oura 穿戴數據 }
+sources:
+  - "pro:n3m8unwqmeng"
+  - "pro:rbrq9xkj9gya"
+  - "pro:ch6arn4p4mjv"

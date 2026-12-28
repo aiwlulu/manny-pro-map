@@ -30,6 +30,9 @@ revenue:
     - { id: mac, name: Mac, share: 8 }
     - { id: ipad, name: iPad, share: 6 }
 sources:
+  - "pro:n3m8unwqmeng"
+  - "pro:rbrq9xkj9gya"
+  - "pro:8wnzv6xzzgwf"
   - "pro:rtqwsk3m4mxk"
   - "pro:wvdcaes6auhw"
   - "propod:cms7or6d0077o01ymcffj7gbb"

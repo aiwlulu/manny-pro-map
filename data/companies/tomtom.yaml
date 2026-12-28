@@ -30,4 +30,6 @@ relations:
   - { type: supplier, target: microsoft, kind: service, segment: enterprise, note: 地圖數據, detail: 地圖與交通合約延續至本年代末, year: 2024, source: "https://www.tomtom.com/newsroom/press-releases/general/522285435/tomtom-signs-long-term-agreement-with-microsoft-to-deliver-location-technology-and-collaborate-on-product-innovation/" }
   - { type: supplier, target: uber, kind: service, segment: enterprise, note: 地圖數據, detail: 2026年續約全球地圖服務, year: 2026, source: "https://www.tomtom.com/newsroom/press-releases/general/130897198110702/tomtom-and-uber-strengthen-ties-to-enhance-on-demand-travel-experiences-globally/" }
 sources:
+  - "pro:n3m8unwqmeng"
+  - "pro:8wnzv6xzzgwf"
   - "podcast:2023-02-07-ep34"
