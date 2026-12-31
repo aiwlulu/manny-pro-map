@@ -23,14 +23,19 @@ Pro Map 是曼報讀者維護的非官方索引。用公司、人物或文章標
 
 ```mermaid
 flowchart LR
-  src["文章與節目<br/>data/sources.yaml<br/>標題、日期、原站連結"]
-  co["公司<br/>data/companies/*.yaml<br/>簡介、人物、營收結構"]
-  ind["產業<br/>data/industries.yaml<br/>上中下游區段"]
-  ppl["人物索引<br/>data/people-sources.json"]
-  co -->|sources 列出談到它的文章| src
+  co[("公司<br/>data/companies/*.yaml<br/>簡介、人物、營收結構")]
+  src[("文章與節目<br/>data/sources.yaml<br/>標題、日期、原站連結")]
+  ind[("產業<br/>data/industries.yaml<br/>上中下游區段")]
+  ppl[("人物索引<br/>data/people-sources.json")]
+  co -->|sources：談到它的文章| src
   co -->|industry、segment| ind
   co -->|relations：收購、投資、<br/>競爭、合作、供應| co
   ppl -->|人名對到文章| src
+  classDef data fill:#eff6ff,stroke:#2563eb,color:#1e3a8a
+  classDef step fill:#f4f4f5,stroke:#71717a,color:#18181b
+  classDef good fill:#ecfdf5,stroke:#059669,color:#064e3b
+  classDef bad fill:#fef2f2,stroke:#dc2626,color:#7f1d1d
+  class co,src,ind,ppl data
 ```
 
 Pro Map 與曼報（Manny Li）無隸屬關係。完整文章與節目請到曼報原站閱讀或收聽，可從 [曼報 Pro 訂閱頁](https://pro.manny-li.com/join) 或 [曼報 Pro 免費導覽](https://tour.manny-li.com/index.html) 開始。
@@ -48,11 +53,27 @@ npm run dev
 
 ```mermaid
 flowchart LR
-  yaml["data/ 底下的<br/>YAML 與 JSON"] --> build["npm run build<br/>scripts/build.mjs"]
-  build -->|格式、id、連結有誤| fail["列出錯誤並停止"]
-  build -->|通過| json["site/data.json"]
-  json --> site["site/ 靜態網站"]
-  site -->|push 到 main| pages["GitHub Actions<br/>建置並發布到 GitHub Pages"]
+  data[("data/ 底下的<br/>YAML 與 JSON")]
+  subgraph local["本機"]
+    build["npm run build<br/>檢查 CSP 雜湊與每筆資料"]
+    build -->|有誤| fail(["列出錯誤並停止"])
+    build -->|通過| out(["產生 site/data.json<br/>與字型，可本機預覽"])
+  end
+  subgraph ci["push 到 main 之後"]
+    action["GitHub Actions<br/>用 Node 22 重跑 build"] --> pages(["發布到 GitHub Pages"])
+  end
+  data -->|commit、push| action
+  data --> build
+  style local fill:transparent,stroke:#a1a1aa,stroke-dasharray:4 3
+  style ci fill:transparent,stroke:#a1a1aa,stroke-dasharray:4 3
+  classDef data fill:#eff6ff,stroke:#2563eb,color:#1e3a8a
+  classDef step fill:#f4f4f5,stroke:#71717a,color:#18181b
+  classDef good fill:#ecfdf5,stroke:#059669,color:#064e3b
+  classDef bad fill:#fef2f2,stroke:#dc2626,color:#7f1d1d
+  class data data
+  class build,action step
+  class out,pages good
+  class fail bad
 ```
 
 建置會檢查每筆資料：文章連結必須是曼報原站的 https 網址、id 與網址不能重複、公司與產業的 id 要對得上，上下游關係要附來源。營收資料超過兩個財年只提醒、不擋建置。
@@ -65,14 +86,20 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-  find["發現錯誤或缺漏"] --> how{"自己改？"}
+  find(["發現錯誤或缺漏"]) --> how{"自己改？"}
   how -->|否| issue["開 issue<br/>附名稱與公開來源"]
   how -->|是| pr["改 data/ 的 YAML<br/>送 PR"]
   pr --> ci["CI 跑 npm run build"]
   ci --> review["維護者核對來源<br/>與著作權底線"]
   issue --> review
-  review --> merge["合併到 main<br/>網站自動更新"]
+  review --> merge(["合併到 main<br/>網站自動更新"])
   merge -.-> release["累積到一個版本<br/>寫進 CHANGELOG 並發版"]
+  classDef data fill:#eff6ff,stroke:#2563eb,color:#1e3a8a
+  classDef step fill:#f4f4f5,stroke:#71717a,color:#18181b
+  classDef good fill:#ecfdf5,stroke:#059669,color:#064e3b
+  classDef bad fill:#fef2f2,stroke:#dc2626,color:#7f1d1d
+  class find,how,issue,pr,ci,review,release step
+  class merge good
 ```
 
 ## 授權

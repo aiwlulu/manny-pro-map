@@ -45,6 +45,7 @@ sources:                        # 必填，至少一筆，id 見 data/sources.ya
 | `competitor` | 與 target 競爭 | 競爭 |
 | `partner` | 與 target 合作 | 合作 |
 | `supplier` | 供應給 target | 客戶 |
+| `customer` | 向 target 採購（target 是供應方） | 供應 |
 | `parent` | target 是旗下公司 | 母公司 |
 | `spinoff` | 分拆出 target | 分拆自 |
 
