@@ -1,0 +1,25 @@
+name: AT&T
+zh: 美國電話電報公司
+aliases: [AT&T Inc., American Telephone and Telegraph Company]
+industry: telecom
+segment: carriers
+summary: 美國電信營運商，為家庭與企業提供行動通訊、光纖寬頻、固定無線網路及企業網路服務。
+logo: { file: "AT&T logo 2016.svg", license: Public domain, author: AT&T }
+links:
+  website: https://www.att.com/
+  investor: https://investors.att.com/
+  leadership: https://investors.att.com/corporate-governance/leadership
+people:
+  - { name: John Stankey, role: 董事長暨執行長, interviewed: true }
+revenue:
+  fy: FY2025
+  total: 130
+  currency: USD
+  growth: 3
+  source: https://www.sec.gov/Archives/edgar/data/732717/000073271726000047/t-4q2025exhibit994.htm
+  segments:
+    - { id: advanced-connectivity, name: 先進連線服務, share: 89 }
+    - { id: legacy, name: 傳統銅線語音與數據, share: 7 }
+    - { id: other, name: 其他, share: 4 }
+sources:
+  - "pro:3adtsaan6ydu"

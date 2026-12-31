@@ -19,6 +19,7 @@ relations:
   - { type: competitor, target: rocket-lab }
   - { type: competitor, target: ula }
 sources:
+  - "pro:3adtsaan6ydu"
   - "pro:3ss5znuzunbe"
   - "pro:3wwyhabrfgca"
   - "podcast:2026-05-05-ep126"
