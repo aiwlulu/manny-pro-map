@@ -1,17 +1,19 @@
 # Pro Map｜曼報公司地圖
 
+> **In English:** An unofficial, reader-built map of 300+ companies covered by Manny Pro, a Traditional Chinese business newsletter and podcast. Search a company, person, or article title, then follow supply-chain, investment, and acquisition links between companies. The site and docs are in Traditional Chinese.
+
 Pro Map 是曼報讀者維護的非官方索引。用公司、人物或文章標題找回曼報談過的主題，再沿著上下游、投資和收購關係探索相關公司。
 
-**[開啟公司地圖](https://aiwlulu.github.io/manny-pro-map/)** · [使用導覽](https://aiwlulu.github.io/manny-pro-map/guide) · [更新紀錄](CHANGELOG.md)
+**[開啟公司地圖](https://aiwlulu.com/manny-pro-map/)** · [使用導覽](https://aiwlulu.com/manny-pro-map/guide) · [更新紀錄](CHANGELOG.md)
 
-[![Pro Map 產業地圖操作畫面](site/guide/landscape.jpg)](https://aiwlulu.github.io/manny-pro-map/)
+[![Pro Map 產業地圖操作畫面](site/guide/landscape.jpg)](https://aiwlulu.com/manny-pro-map/)
 
 ## 怎麼用
 
 - **找文章與節目**　搜尋公司、人物或文章標題。公司卡會列出收錄的曼報 Pro 文章、Pro Podcast 和公開曼報 Podcast，點標題即可前往原站。
-- **看一家公司**　例如開啟 [NVIDIA 公司卡](https://aiwlulu.github.io/manny-pro-map/#/c/nvidia)，查看關鍵人物、相關文章、營收結構和資料來源。
-- **沿著產業鏈探索**　從產業地圖選一家公司，查看上下游與資金關係。也可以切換到 [氣泡圖](https://aiwlulu.github.io/manny-pro-map/#/bubbles)，瀏覽公司在各產業的分布。
-- **從人名回找內容**　在 [人物索引](https://aiwlulu.github.io/manny-pro-map/#/people) 查看人物與公司的關聯，或依「巨人之聲」欄目篩選。
+- **看一家公司**　例如開啟 [NVIDIA 公司卡](https://aiwlulu.com/manny-pro-map/#/c/nvidia)，查看關鍵人物、相關文章、營收結構和資料來源。
+- **沿著產業鏈探索**　從產業地圖選一家公司，查看上下游與資金關係。也可以切換到 [氣泡圖](https://aiwlulu.com/manny-pro-map/#/bubbles)，瀏覽公司在各產業的分布。
+- **從人名回找內容**　在 [人物索引](https://aiwlulu.com/manny-pro-map/#/people) 查看人物與公司的關聯，或依「巨人之聲」欄目篩選。
 
 ## 資料來源
 
